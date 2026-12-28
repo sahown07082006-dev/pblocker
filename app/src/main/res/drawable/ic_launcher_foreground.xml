@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Minimal geometric shield outline -->
+    <path
+        android:fillColor="#111B27"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="4.2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M54,24 L77,33 V51 C77,66.5 67,78.5 54,83.5 C41,78.5 31,66.5 31,51 V33 Z" />
+
+    <!-- Minimal keyhole core -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,44 A4.5,4.5 0 1,1 53.99,44 Z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M51.8,51 H56.2 L57.2,64 H50.8 Z" />
+</vector>
